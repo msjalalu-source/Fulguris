@@ -879,6 +879,12 @@ class WebPageClient(
             return true
         }
 
+        // Plus card on our home page: ask for a new website address
+        if (url == "fulguris://add-bookmark") {
+            webPageTab.showAddBookmarkDialog()
+            return true
+        }
+
         // Keyword lock: blocked searches from links, forms and redirects
         if (request.isForMainFrame && fulguris.utils.KeywordBlocker.isBlocked(url)) {
             view.loadDataWithBaseURL(null, fulguris.utils.KeywordBlocker.blockedPageHtml(), "text/html", "UTF-8", null)

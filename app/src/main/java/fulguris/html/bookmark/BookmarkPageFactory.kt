@@ -91,7 +91,7 @@ class BookmarkPageFactory @Inject constructor(
                 .toList()
         }
         .flattenAsObservable { it }
-        .map { (folder, viewModels) -> Pair(folder, construct(viewModels)) }
+        .map { (folder, viewModels) -> Pair(folder, construct(viewModels, folder is Bookmark.Folder.Root)) }
         .subscribeOn(databaseScheduler)
         .observeOn(diskScheduler)
         .doOnNext { (folder, content) ->
@@ -116,7 +116,7 @@ class BookmarkPageFactory @Inject constructor(
         }
     }
 
-    private fun construct(list: List<BookmarkViewModel>): String {
+    private fun construct(list: List<BookmarkViewModel>, isRoot: Boolean): String {
         val useDarkTheme = (App.currentContext() as? WebBrowserActivity)?.isDarkTheme() == false
         return parse(bookmarkPageReader.provideHtml()
             // Theme our page first
@@ -129,6 +129,7 @@ class BookmarkPageFactory @Inject constructor(
             title { title }
             body {
                 val repeatableElement = id("repeated").removeElement()
+                val addCard = id("add_card").removeElement()
                 id("content") {
                     // Render all items in order: ".." first (if present), then folders and bookmarks
                     list.forEach {
@@ -142,14 +143,16 @@ class BookmarkPageFactory @Inject constructor(
                                     attr("src", localIcon)
                                 } else {
                                     // Show the real site icon, fall back to our local icon when it cannot be loaded
-                                    attr("src", "https://icons.duckduckgo.com/ip3/$siteHost.ico")
-                                    attr("onerror", "this.onerror=null;this.src='$localIcon'")
+                                    attr("src", "https://www.google.com/s2/favicons?domain=$siteHost&sz=128")
+                                    attr("onerror", "this.onerror=function(){this.onerror=null;this.src='$localIcon'};this.src='https://icons.duckduckgo.com/ip3/$siteHost.ico'")
                                 }
                             }
                             id("title") { appendText(it.title) }
                         }
                         appendChild(newElement)
                     }
+                    // The plus card goes last, only on the main page
+                    if (isRoot) appendChild(addCard)
                 }
             }
         }

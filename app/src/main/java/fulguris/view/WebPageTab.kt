@@ -375,6 +375,22 @@ class WebPageTab(
     }
 
     /**
+     * Ask for a new website address from the plus card of our home page and add it as a bookmark.
+     */
+    fun showAddBookmarkDialog() {
+        dialogBuilder.showAddBookmarkDialog(
+            activity,
+            webBrowser,
+            fulguris.database.Bookmark.Entry(
+                url = "https://",
+                title = "",
+                position = 0,
+                folder = fulguris.database.Bookmark.Folder.Root
+            )
+        )
+    }
+
+    /**
      * Get the current user agent used by the WebView.
      *
      * @return retuns the current user agent of the WebView instance, or an empty string if the
