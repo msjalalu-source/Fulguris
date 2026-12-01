@@ -28,10 +28,33 @@ object KeywordBlocker {
     /** How many words are blocked, for the settings page. */
     fun count(): Int = KEYWORDS.size
 
+    private val BYPASS_WORDS = listOf("proxy", "vpn", "unblock", "anonymizer", "hidemyass", "hide.me", "tor2web", "croxy", "hidester", "whoer")
+
+    private val BYPASS_HOSTS = listOf(
+        "translate.goog", "translate.google.com", "translate.googleusercontent.com",
+        "webcache.googleusercontent.com", "archive.org", "archive.ph", "archive.today",
+        "archive.is", "cdn.ampproject.org"
+    )
+
+    /** Sites used to get around the blocking: proxies, VPN pages, translate/cache/archive tricks, bare IP addresses. */
+    fun isBypassSite(url: String): Boolean {
+        return try {
+            val host = Uri.parse(url).host?.lowercase() ?: return false
+            if (BYPASS_HOSTS.any { host == it || host.endsWith("." + it) }) return true
+            if (BYPASS_WORDS.any { host.contains(it) }) return true
+            if (host.endsWith(".onion")) return true
+            val isIp = host.all { it.isDigit() || it == '.' } && host.count { it == '.' } == 3
+            isIp && !(host.startsWith("10.") || host.startsWith("127.") || host.startsWith("192.168.") || host.startsWith("172."))
+        } catch (e: Exception) {
+            false
+        }
+    }
+
     /** True when this address is a web search for a blocked word. */
     fun isBlocked(url: String?): Boolean {
         if (url.isNullOrEmpty()) return false
         if (!url.startsWith("http://") && !url.startsWith("https://")) return false
+        if (isBypassSite(url)) return true
         return try {
             val uri = Uri.parse(url)
             uri.queryParameterNames.any { name ->
@@ -49,5 +72,5 @@ object KeywordBlocker {
     fun blockedPageHtml(): String = "<html><head><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">" +
         "<style>body{margin:0;background:#12151C;color:#E5E7EB;font-family:sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;text-align:center}" +
         "h1{font-size:20px;margin:0 0 8px}p{margin:0;color:#9CA3AF;font-size:14px}</style></head>" +
-        "<body><div><h1>Blocked</h1><p>This search contains a word that is blocked in this browser.</p></div></body></html>"
+        "<body><div><h1>Blocked</h1><p>This page or search is blocked in this browser.</p></div></body></html>"
 }
