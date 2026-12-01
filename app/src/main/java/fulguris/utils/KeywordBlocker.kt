@@ -10,7 +10,7 @@ import android.net.Uri
 object KeywordBlocker {
 
     /** Blocked words, fixed in the app. */
-    private val KEYWORDS = listOf("hot", "intimate", "adult", "kiss", "video", "anonymous", "anonymity", "18+", "apk")
+    private val KEYWORDS = listOf("web", "browser", "online", "hot", "intimate", "adult", "kiss", "video", "anonymous", "anonymity", "18+", "apk")
 
     /** Address parameters that carry what the user searched for. */
     private val QUERY_PARAMS = setOf(
