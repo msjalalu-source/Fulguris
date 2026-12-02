@@ -121,7 +121,6 @@ import fulguris.view.SearchView
 import io.reactivex.Completable
 import io.reactivex.Scheduler
 import io.reactivex.rxkotlin.subscribeBy
-import junit.framework.Assert.assertNull
 import org.json.JSONObject
 import timber.log.Timber
 import java.io.IOException
