@@ -380,6 +380,15 @@
                         />
 
                     <TextView
+                        android:id="@+id/menuItemAutofill"
+                        style="@style/BrowserTextMenuItem"
+                        android:visibility="gone"
+                        tools:visibility="visible"
+                        app:drawableStartCompat="@drawable/ic_password"
+                        android:text="@string/action_autofill"
+                        />
+
+                    <TextView
                         android:id="@+id/menuItemLaunchApp"
                         style="@style/BrowserTextMenuItem"
                         android:visibility="gone"

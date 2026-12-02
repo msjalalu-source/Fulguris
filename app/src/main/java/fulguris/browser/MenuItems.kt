@@ -320,6 +320,16 @@ object MenuItems {
             defaultMenu = MenuType.HiddenMenu,
             preferredMenu = MenuType.TabMenu
         ),
+        MenuItemId.Autofill to MenuItem(
+            id = MenuItemId.Autofill,
+            labelId = R.string.action_autofill,
+            iconId = R.drawable.ic_password,
+            viewId = R.id.menuItemAutofill,
+            canBeInMainMenu = true,
+            canBeInTabMenu = true,
+            defaultMenu = MenuType.MainMenu,
+            preferredMenu = MenuType.MainMenu
+        ),
         MenuItemId.Pip to MenuItem(
             id = MenuItemId.Pip,
             labelId = R.string.action_pip,

@@ -57,6 +57,7 @@ enum class MenuItemId {
     Cookies,
     AddToHome,
     ForceReload,
+    Autofill,
     Pip,
     LaunchApp,
     FullMenu,

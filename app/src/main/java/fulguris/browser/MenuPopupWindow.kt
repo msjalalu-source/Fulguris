@@ -289,6 +289,7 @@ class MenuPopupWindow : PopupWindow {
         iBinding.menuItemConsole.isVisible = false
         iBinding.menuItemCookies.isVisible = false
         iBinding.menuItemForceReload.isVisible = false
+        iBinding.menuItemAutofill.isVisible = false
         iBinding.menuItemLaunchApp.isVisible = false
         iBinding.menuItemPip.isVisible = false
         iBinding.menuItemFullMenu.isVisible = false
@@ -331,6 +332,7 @@ class MenuPopupWindow : PopupWindow {
             MenuItemId.Console -> iBinding.menuItemConsole.isVisible = true
             MenuItemId.Cookies -> iBinding.menuItemCookies.isVisible = true
             MenuItemId.ForceReload -> iBinding.menuItemForceReload.isVisible = true
+            MenuItemId.Autofill -> iBinding.menuItemAutofill.isVisible = true
             MenuItemId.LaunchApp -> iBinding.menuItemLaunchApp.isVisible = true
             MenuItemId.Pip -> iBinding.menuItemPip.isVisible = true
             MenuItemId.FullMenu -> iBinding.menuItemFullMenu.isVisible = true
@@ -392,6 +394,7 @@ class MenuPopupWindow : PopupWindow {
                 iBinding.menuItemConsole.isVisible = false
                 iBinding.menuItemCookies.isVisible = false
                 iBinding.menuItemForceReload.isVisible = false
+                iBinding.menuItemAutofill.isVisible = false
                 iBinding.menuItemLaunchApp.isVisible = false
                 iBinding.menuItemPip.isVisible = false
             } else {
@@ -408,6 +411,7 @@ class MenuPopupWindow : PopupWindow {
                     iBinding.menuItemAdBlock.isVisible = false
                     iBinding.menuItemTranslate.isVisible = false
                     iBinding.menuItemForceReload.isVisible = false
+                    iBinding.menuItemAutofill.isVisible = false
                     iBinding.menuItemLaunchApp.isVisible = false
                     iBinding.menuItemPip.isVisible = false
                 }

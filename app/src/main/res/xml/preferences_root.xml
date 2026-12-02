@@ -36,6 +36,14 @@
         />
 
     <Preference
+        x:fragment="fulguris.settings.fragment.AutofillSettingsFragment"
+        x:title="@string/settings_autofill"
+        x:summary="@string/pref_summary_autofill"
+        x:icon="@drawable/ic_password"
+        x:singleLineTitle="false"
+        />
+
+    <Preference
         x:fragment="fulguris.settings.fragment.DomainsSettingsFragment"
         x:summary="@string/pref_summary_domains"
         x:title="@string/pref_title_domains"

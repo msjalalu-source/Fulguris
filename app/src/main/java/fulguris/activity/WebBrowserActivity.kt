@@ -729,6 +729,7 @@ abstract class WebBrowserActivity : ThemedBrowserActivity(),
             onMenuItemClicked(iBinding.menuItemAdBlock) { dismiss(); executeAction(R.id.action_block) }
             onMenuItemClicked(iBinding.menuItemTranslate) { dismiss(); executeAction(R.id.action_translate) }
             onMenuItemClicked(iBinding.menuItemForceReload) { dismiss(); executeAction(R.id.action_force_reload) }
+            onMenuItemClicked(iBinding.menuItemAutofill) { dismiss(); executeAction(R.id.action_autofill) }
             onMenuItemClicked(iBinding.menuItemLaunchApp) { dismiss(); executeAction(R.id.action_launch_app) }
             onMenuItemClicked(iBinding.menuItemPip) { dismiss(); executeAction(R.id.action_pip) }
             onMenuItemClicked(iBinding.menuItemFullMenu) {
@@ -2531,6 +2532,13 @@ abstract class WebBrowserActivity : ThemedBrowserActivity(),
                     searchView.setText("")
                 } else {
                     refreshOrStop()
+                }
+                return true
+            }
+            R.id.action_autofill -> {
+                // Fill the form on the current page with the saved autofill details
+                fulguris.autofill.AutofillEngine.executeAutofill(this, currentTabView) { _, _, msg ->
+                    runOnUiThread { android.widget.Toast.makeText(this, msg, android.widget.Toast.LENGTH_SHORT).show() }
                 }
                 return true
             }

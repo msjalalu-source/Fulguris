@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <x.PreferenceCategory android:title="Autofill" app:singleLineTitle="false">
+        <x.SwitchPreference android:key="af.isEnabled" android:title="Enable autofill" android:defaultValue="false" app:singleLineTitle="false" />
+        <x.SwitchPreference android:key="af.overwriteExistingFields" android:title="Overwrite fields that are already filled" android:defaultValue="false" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Personal details" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.personalInfo.userNameEn" android:title="Name (English)" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.userNameBn" android:title="Name (Bengali)" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.fatherNameEn" android:title="Father's name (English)" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.fatherNameBn" android:title="Father's name (Bengali)" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.motherNameEn" android:title="Mother's name (English)" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.motherNameBn" android:title="Mother's name (Bengali)" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.address" android:title="Address" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.phone" android:title="Phone" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.email" android:title="Email" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.dateOfBirth" android:title="Date of birth" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.nationality" android:title="Nationality" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.gender" android:title="Gender" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.maritalStatus" android:title="Marital status" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.bloodGroup" android:title="Blood group" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.height" android:title="Height" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.nationalId" android:title="National ID" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.religion" android:title="Religion" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.birthRegistration" android:title="Birth registration" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.passportId" android:title="Passport ID" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.quota" android:title="Quota" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.departmentalStatus" android:title="Departmental status" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Present address" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.personalInfo.presentCareOf" android:title="Care of" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.presentVillageRoad" android:title="Village / road" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.presentDistrict" android:title="District" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.presentUpazila" android:title="Upazila" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.presentPostOffice" android:title="Post office" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.presentPostCode" android:title="Post code" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Permanent address" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.personalInfo.permanentCareOf" android:title="Care of" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.permanentVillageRoad" android:title="Village / road" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.permanentDistrict" android:title="District" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.permanentUpazila" android:title="Upazila" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.permanentPostOffice" android:title="Post office" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.personalInfo.permanentPostCode" android:title="Post code" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Professional profile" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.professionalProfile" android:title="Professional profile" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Work experience 1" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.workExperience.0.employer" android:title="Employer" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.0.designation" android:title="Designation" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.0.period" android:title="Period" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.0.responsibilities" android:title="Responsibilities" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.0.serviceStart" android:title="Service start" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.0.serviceEnd" android:title="Service end" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.0.jobDescription" android:title="Job description" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Work experience 2" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.workExperience.1.employer" android:title="Employer" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.1.designation" android:title="Designation" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.1.period" android:title="Period" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.1.responsibilities" android:title="Responsibilities" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.1.serviceStart" android:title="Service start" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.1.serviceEnd" android:title="Service end" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.1.jobDescription" android:title="Job description" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Work experience 3" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.workExperience.2.employer" android:title="Employer" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.2.designation" android:title="Designation" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.2.period" android:title="Period" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.2.responsibilities" android:title="Responsibilities" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.2.serviceStart" android:title="Service start" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.2.serviceEnd" android:title="Service end" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.workExperience.2.jobDescription" android:title="Job description" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Education 1" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.education.0.qualification" android:title="Qualification" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.0.institution" android:title="Institution" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.0.year" android:title="Year" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.0.result" android:title="Result" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.0.board" android:title="Board" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.0.rollNo" android:title="Roll no" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.0.groupSubject" android:title="Group / subject" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.0.courseDuration" android:title="Course duration" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Education 2" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.education.1.qualification" android:title="Qualification" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.1.institution" android:title="Institution" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.1.year" android:title="Year" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.1.result" android:title="Result" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.1.board" android:title="Board" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.1.rollNo" android:title="Roll no" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.1.groupSubject" android:title="Group / subject" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.1.courseDuration" android:title="Course duration" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Education 3" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.education.2.qualification" android:title="Qualification" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.2.institution" android:title="Institution" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.2.year" android:title="Year" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.2.result" android:title="Result" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.2.board" android:title="Board" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.2.rollNo" android:title="Roll no" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.2.groupSubject" android:title="Group / subject" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.education.2.courseDuration" android:title="Course duration" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Skills" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.skills.0" android:title="Skill 1" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.skills.1" android:title="Skill 2" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.skills.2" android:title="Skill 3" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.skills.3" android:title="Skill 4" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.skills.4" android:title="Skill 5" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Languages" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.languages.0" android:title="Language 1" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.languages.1" android:title="Language 2" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Interests" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.interests.0" android:title="Interest 1" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.interests.1" android:title="Interest 2" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.interests.2" android:title="Interest 3" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.interests.3" android:title="Interest 4" app:singleLineTitle="false" />
+        <x.EditTextPreference android:key="af.interests.4" android:title="Interest 5" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+    <x.PreferenceCategory android:title="Declaration" app:singleLineTitle="false">
+        <x.EditTextPreference android:key="af.declaration" android:title="Declaration" app:singleLineTitle="false" />
+    </x.PreferenceCategory>
+
+</PreferenceScreen>
