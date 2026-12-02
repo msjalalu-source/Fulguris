@@ -86,15 +86,6 @@ class ExtensionSettingsFragment : AbstractSettingsFragment() {
         // Populate script information
         populateScriptInfo(script)
 
-        // View Source button
-        clickablePreference(
-            preference = getString(R.string.pref_key_extension_view_source),
-            onClick = {
-                openCodeEditor(scriptId)
-                true
-            }
-        )
-
         // Delete button
         clickablePreference(
             preference = getString(R.string.pref_key_extension_delete),
@@ -103,11 +94,6 @@ class ExtensionSettingsFragment : AbstractSettingsFragment() {
                 true
             }
         )
-    }
-
-    private fun openCodeEditor(scriptId: String) {
-        val intent = fulguris.activity.CodeEditorActivity.createIntent(requireContext(), scriptId)
-        startActivity(intent)
     }
 
     private fun populateScriptInfo(script: fulguris.userscript.UserScript) {

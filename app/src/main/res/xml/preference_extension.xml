@@ -87,14 +87,6 @@
         x:title="@string/pref_title_extension_actions"
         x:singleLineTitle="false">
 
-        <!-- View source code -->
-        <Preference
-            x:key="@string/pref_key_extension_view_source"
-            x:title="@string/pref_title_source_code"
-            x:icon="@drawable/ic_code"
-            x:singleLineTitle="false"
-            x:iconSpaceReserved="true"/>
-
         <!-- Delete script -->
         <Preference
             x:key="@string/pref_key_extension_delete"

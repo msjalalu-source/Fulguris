@@ -405,12 +405,6 @@
         </activity>
 
         <activity
-            android:name="fulguris.activity.CodeEditorActivity"
-            android:label="@string/pref_title_source_code"
-            android:parentActivityName="fulguris.activity.SettingsActivity"
-            android:theme="@style/Theme.App.DayNight"
-            android:exported="false" />
-        <activity
             android:name="fulguris.activity.ReadingActivity"
             android:colorMode="wideColorGamut"
             android:resizeableActivity="true"

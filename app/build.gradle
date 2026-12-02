@@ -376,10 +376,6 @@ dependencies {
     // reading mode
     implementation 'net.dankito.readability4j:readability4j:1.0.8'
 
-    // Sora Editor for viewing userscript source code
-    implementation platform('io.github.Rosemoe.sora-editor:bom:0.23.4')
-    implementation 'io.github.Rosemoe.sora-editor:editor'
-    implementation 'io.github.Rosemoe.sora-editor:language-textmate'
 
     // Built-in files support
     implementation(libs.mezzanine.core)
