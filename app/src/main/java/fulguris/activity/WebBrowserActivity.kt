@@ -68,9 +68,6 @@ import androidx.preference.Preference
 import androidx.preference.PreferenceFragmentCompat
 import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
-import com.android.volley.*
-import com.android.volley.toolbox.JsonObjectRequest
-import com.android.volley.toolbox.Volley
 import com.google.android.material.bottomsheet.BottomSheetBehavior
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
@@ -233,7 +230,6 @@ abstract class WebBrowserActivity : ThemedBrowserActivity(),
     }
 
     // HTTP
-    private lateinit var queue: RequestQueue
 
     // Image
     private val backgroundDrawable = ColorDrawable()
@@ -432,7 +428,6 @@ abstract class WebBrowserActivity : ThemedBrowserActivity(),
         iBinding.findInPageInclude.buttonBack.setOnClickListener(this)
         iBinding.findInPageInclude.buttonQuit.setOnClickListener(this)
 
-        queue = Volley.newRequestQueue(this)
         createMenuCustom()
         createMenuSessions()
         tabsDialog = BottomSheetDialog(this)
@@ -3561,7 +3556,6 @@ abstract class WebBrowserActivity : ThemedBrowserActivity(),
         // Though I'm pretty sure this activity is locked in some other ways, probably a lost cause at this stage...
         iPlaceHolder = null
         //
-        queue.cancelAll(TAG)
 
         incognitoNotification?.hide()
 
